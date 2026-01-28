@@ -1,0 +1,6 @@
+@Vinyl.Maker.Api_HostAddress = http://localhost:5174
+
+GET {{Vinyl.Maker.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

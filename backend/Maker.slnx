@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Maker.Api/Maker.Api.csproj" />
+  <Project Path="Maker.Console/Maker.Csl.csproj" />
+  <Project Path="Maker.Core/Maker.Core.csproj" />
+  <Project Path="Maker.Tests/Maker.Tests.csproj" />
+</Solution>

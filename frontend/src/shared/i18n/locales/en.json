@@ -1,0 +1,56 @@
+{
+  "app": {
+    "title": "Layout Maker",
+    "description": "Create and configure your PDF layout automatically"
+  },
+  "file": {
+    "uploaded": "Uploaded files",
+    "uploadedCount": "Uploaded files ({{count}})",
+    "noFiles": "No files uploaded",
+    "uploadSuccess": "File uploaded",
+    "uploadSuccessDescription": "{{fileName}} has been added successfully",
+    "uploadError": "Upload failed",
+    "deleteSuccess": "File deleted",
+    "deleteSuccessDescription": "{{fileName}} has been deleted",
+    "deleteError": "Delete failed",
+    "deleteErrorDescription": "Unable to delete the file. Please try again.",
+    "fileTooLarge": "File too large. Maximum: {{maxSizeMB}} MB",
+    "invalidFileType": "Unsupported file type",
+    "quantity": "Qty",
+    "dragDrop": "Drag and drop a file here or click to select",
+    "selectFile": "Select a file",
+    "acceptedTypes": "PDF, PNG, JPG, JPEG, GIF, WEBP, TIFF (max {{maxSizeMB}} MB)"
+  },
+  "layout": {
+    "title": "Layout configuration",
+    "description": "Sheet and placement parameters",
+    "sheetWidth": "Sheet width",
+    "margin": "Margin",
+    "spacing": "Spacing between items",
+    "enableCutLines": "Enable cut lines",
+    "cutLineOverhang": "Cut line overhang",
+    "generateError": "PDF generation failed",
+    "generateErrorDescription": "An error occurred while generating the PDF",
+    "noPdfGenerated": "No PDF generated",
+    "noPdfGeneratedDescription": "Add files and configure the layout.",
+    "generating": "Generating PDF...",
+    "generate": "Generate PDF",
+    "generateSuccess": "PDF generated successfully",
+    "presets": "Presets",
+    "custom": "Custom"
+  },
+  "pdf": {
+    "download": "Download",
+    "preview": "PDF Preview"
+  },
+  "common": {
+    "error": "An unknown error occurred",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "select": "Select...",
+    "selectDate": "Select a date",
+    "search": "Search...",
+    "noResults": "No results."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "app": {
+    "title": "Layout Maker",
+    "description": "Créez et configurez votre layout PDF automatiquement"
+  },
+  "file": {
+    "uploaded": "Fichiers uploadés",
+    "uploadedCount": "Fichiers uploadés ({{count}})",
+    "noFiles": "Aucun fichier uploadé",
+    "uploadSuccess": "Fichier uploadé",
+    "uploadSuccessDescription": "{{fileName}} a été ajouté avec succès",
+    "uploadError": "Échec de l'upload",
+    "deleteSuccess": "Fichier supprimé",
+    "deleteSuccessDescription": "{{fileName}} a été supprimé",
+    "deleteError": "Échec de la suppression",
+    "deleteErrorDescription": "Impossible de supprimer le fichier. Veuillez réessayer.",
+    "fileTooLarge": "Fichier trop volumineux. Maximum: {{maxSizeMB}} MB",
+    "invalidFileType": "Type de fichier non supporté",
+    "quantity": "Qté",
+    "dragDrop": "Glissez-déposez un fichier ici ou cliquez pour sélectionner",
+    "selectFile": "Sélectionner un fichier",
+    "acceptedTypes": "PDF, PNG, JPG, JPEG, GIF, WEBP, TIFF (max {{maxSizeMB}} MB)"
+  },
+  "layout": {
+    "title": "Configuration du layout",
+    "description": "Paramètres de la feuille et du placement",
+    "sheetWidth": "Largeur de la feuille",
+    "margin": "Marge",
+    "spacing": "Espacement entre items",
+    "enableCutLines": "Activer les lignes de coupe",
+    "cutLineOverhang": "Dépassement des lignes de coupe",
+    "generateError": "Échec de la génération du PDF",
+    "generateErrorDescription": "Une erreur est survenue lors de la génération du PDF",
+    "noPdfGenerated": "Aucun PDF généré",
+    "noPdfGeneratedDescription": "Ajoutez des fichiers et configurez le layout.",
+    "generating": "Génération du PDF...",
+    "generate": "Générer le PDF",
+    "generateSuccess": "PDF généré avec succès",
+    "presets": "Presets",
+    "custom": "Personnalisé"
+  },
+  "pdf": {
+    "download": "Télécharger",
+    "preview": "Aperçu PDF"
+  },
+  "common": {
+    "error": "Une erreur inconnue s'est produite",
+    "retry": "Réessayer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "select": "Sélectionner...",
+    "selectDate": "Sélectionner une date",
+    "search": "Rechercher...",
+    "noResults": "Aucun résultat."
+  }
+}

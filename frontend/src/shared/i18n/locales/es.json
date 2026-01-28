@@ -1,0 +1,56 @@
+{
+  "app": {
+    "title": "Layout Maker",
+    "description": "Crea y configura tu diseño PDF automáticamente"
+  },
+  "file": {
+    "uploaded": "Archivos subidos",
+    "uploadedCount": "Archivos subidos ({{count}})",
+    "noFiles": "No hay archivos subidos",
+    "uploadSuccess": "Archivo subido",
+    "uploadSuccessDescription": "{{fileName}} ha sido añadido con éxito",
+    "uploadError": "Error al subir",
+    "deleteSuccess": "Archivo eliminado",
+    "deleteSuccessDescription": "{{fileName}} ha sido eliminado",
+    "deleteError": "Error al eliminar",
+    "deleteErrorDescription": "No se pudo eliminar el archivo. Por favor, inténtelo de nuevo.",
+    "fileTooLarge": "Archivo demasiado grande. Máximo: {{maxSizeMB}} MB",
+    "invalidFileType": "Tipo de archivo no soportado",
+    "quantity": "Cant",
+    "dragDrop": "Arrastra y suelta un archivo aquí o haz clic para seleccionar",
+    "selectFile": "Seleccionar un archivo",
+    "acceptedTypes": "PDF, PNG, JPG, JPEG, GIF, WEBP, TIFF (máx {{maxSizeMB}} MB)"
+  },
+  "layout": {
+    "title": "Configuración del diseño",
+    "description": "Parámetros de la hoja y colocación",
+    "sheetWidth": "Ancho de la hoja",
+    "margin": "Margen",
+    "spacing": "Espaciado entre elementos",
+    "enableCutLines": "Activar líneas de corte",
+    "cutLineOverhang": "Sobresaliente de las líneas de corte",
+    "generateError": "Error al generar el PDF",
+    "generateErrorDescription": "Ocurrió un error al generar el PDF",
+    "noPdfGenerated": "No se generó PDF",
+    "noPdfGeneratedDescription": "Agrega archivos y configura el diseño.",
+    "generating": "Generando PDF...",
+    "generate": "Generar PDF",
+    "generateSuccess": "PDF generado con éxito",
+    "presets": "Presets",
+    "custom": "Personalizado"
+  },
+  "pdf": {
+    "download": "Descargar",
+    "preview": "Vista previa PDF"
+  },
+  "common": {
+    "error": "Ocurrió un error desconocido",
+    "retry": "Reintentar",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "select": "Seleccionar...",
+    "selectDate": "Seleccionar una fecha",
+    "search": "Buscar...",
+    "noResults": "Sin resultados."
+  }
+}
